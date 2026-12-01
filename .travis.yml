@@ -25,6 +25,7 @@ script:
     - make test_docker
 
 after_success:
+    echo "Running after_succcess section."
     - ./deploy.sh $pa_pwd $pa_api_token
 
 
